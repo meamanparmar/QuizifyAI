@@ -1,32 +1,25 @@
-# === Node.js / Backend ===
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-package-lock.json
-.env
-.env.local
-.env.*.local
+# === Backend (src) ===
+src/node_modules/
+src/.env
+src/.env.local
+src/.env.*.local
+src/npm-debug.log*
+src/yarn-error.log*
+src/pnpm-debug.log*
 
-# === Angular / Frontend ===
-dist/
-.angular/
-.tmp/
-coverage/
+# === Angular frontend ===
+quiz-frontend/node_modules/
+quiz-frontend/dist/
+quiz-frontend/.angular/
+quiz-frontend/coverage/
+
+# === Logs (both) ===
 *.log
 
 # === IDE / Editor ===
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# === OS Files ===
+# === OS ===
 .DS_Store
 Thumbs.db
-
-# === Misc ===
-*.tgz
-*.zip
-*.tar
